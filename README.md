@@ -1,361 +1,121 @@
-# Deliveroo Clone — White-Label Solution by Miracuves
+# Deliveroo Clone — White-Label Food Delivery & Restaurant Ordering Platform by Miracuves
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxeats.mimeld.com)
-[![Solution Page](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/deliveroo-clone/)
+[![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/deliveroo-clone/)
 [![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/deliveroo-clone/#pricing)
 [![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
 
+**MXEats** is a production-ready, white-label Deliveroo clone: a complete food-delivery platform with customer, restaurant, and delivery-partner apps — delivered with **100% source code ownership** in **6 working days**.
+
+> 🍔 **See it running before you talk to anyone.** Live customer app, restaurant panel, rider app, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/deliveroo-clone#demo). No sales call required.
+
 ---
 
-## Table of Contents
-
-1. [Who Is This For?](#who-is-this-for)
-2. [How It Works](#how-it-works)
-3. [Core Features](#core-features)
-4. [Architecture](#architecture)
-5. [Revenue Streams](#revenue-streams)
-6. [What's Included](#whats-included)
-7. [Deployment Timeline](#deployment-timeline)
-8. [Why Not Build From Scratch?](#why-not-build-from-scratch)
-9. [Market Opportunity](#market-opportunity)
-10. [Client Testimonials](#client-testimonials)
-11. [FAQ](#faq)
-12. [Resources](#resources)
-13. [About Miracuves](#about-miracuves)
-
-## Live Demos
+## 🚀 Live Demos
 
 | Environment | URL | What you can test |
 |---|---|---|
-| Web Platform | [mxeats.mimeld.com](https://mxeats.mimeld.com) | Full experience in the browser |
-| Mobile App (Android) | [mas.mimeld.com](https://mas.mimeld.com) | Browse, transact, engage |
-| Admin Dashboard | [Solution page → Demo](https://miracuves.com/deliveroo-clone/#demo) | Users, content, plans, analytics |
+| 📱 Customer App (Android) | [mas.mimeld.com](https://mas.mimeld.com) | Browse restaurants, customize orders, track delivery, pay, rate |
+| 🍽️ Restaurant Panel | [Solution page → Demo](https://miracuves.com/deliveroo-clone#demo) | Manage menu, orders, prep time, analytics, payouts |
+| 🛵 Delivery Partner App | [Solution page → Demo](https://miracuves.com/deliveroo-clone#demo) | Accept orders, navigate, batch deliveries, track earnings |
+| 🛠️ Admin Console | [Solution page → Demo](https://miracuves.com/deliveroo-clone#demo) | Restaurants, commissions, zones, disputes, finance reports |
 
-Demo credentials: [miracuves.com/deliveroo-clone -> Demo section](https://miracuves.com/deliveroo-clone/#demo)
-
-## What Makes This Deliveroo Clone Different
-
-<!-- TODO: fill 3-5 vertical-specific differentiators -->
-
-## Who Is This For?
-
-| Buyer Type | Use Case |
-|---|---|
-| Food Tech Founders | Launch a hyperlocal food delivery brand |
-| Cloud Kitchen Operators | Build a branded delivery channel for kitchen networks |
-| Restaurant Groups | Create a direct ordering platform for your restaurants |
-| Agencies | White-label food delivery platform for cities |
+Demo credentials for all environments: **[miracuves.com/deliveroo-clone → Demo section](https://miracuves.com/deliveroo-clone/#demo)**
 
 ---
 
-## How It Works
+## ✨ What Makes This Deliveroo Clone Different
 
-1. Customer browses nearby restaurants and menus
-2. Order is placed with customizations and delivery address
-3. Restaurant receives, prepares, and marks order ready
-4. Rider is dispatched and navigates to the restaurant for pickup
-5. Rider delivers to customer with live tracking
-6. Payment is processed; restaurant receives settlement
+Most food-delivery scripts stop at "browse + cart + checkout." This platform ships with the features that actually run a restaurant-delivery *business*:
 
----
+- **Commission-Free Tier** — let restaurants opt for a 0%-commission self-delivery mode — same app, their riders, your platform revenue from premium features
+- **Multi-Cart Group Orders** — office teams order from 3+ restaurants in one cart with one delivery fee — the feature corporate clients actually pay for
+- **Cloud Kitchen Native** — dark stores, virtual brands, KDS (kitchen display), and packaging rules built in — not bolted on as a settings page
+- **Dine-In + Delivery Unified** — one menu serves QR-table-ordering, takeaway, and delivery — restaurants don't manage three separate systems
+- **AI Demand Forecasting** — predicts order volume per zone per hour so restaurants pre-prep and riders pre-position — cuts wait times 20%
 
-## Core Features
+## 📦 Core Features
 
-### Customer App
-- Restaurant discovery
-- Menu browsing
-- Cart & checkout
-- Live order tracking
-- Push notifications
-- Saved addresses
-- Payment methods
-- Order history & reorder
-- Reviews & ratings
+**Customer:** browse restaurants · cuisine search · order customization · scheduled delivery · live tracking · multi-payment · ratings · 1-tap reorder · group orders · in-app chat
 
-### Restaurant Panel
-- Menu management
-- Order dashboard
-- Analytics & reports
-- Promotions & discounts
-- Customer reviews
+**Restaurant:** menu builder · order management · prep-time settings · delivery radius · sales analytics · promo tools · payout requests · in-app chat
 
-### Driver App
-- Order dispatch
-- Navigation
-- Delivery confirmation
-- Earnings dashboard
-- Availability toggle
+**Delivery Partner:** auto-assigned orders · navigation · multi-order batching · earnings dashboard · instant pay · performance score
 
-### Admin Panel
-- Restaurant onboarding
-- Commission management
-- User management
-- Analytics dashboard
-- Promo campaigns
-- Customer support
+**Admin:** restaurant onboarding · commission engine · delivery zone management · dispute resolution · dynamic commission · finance reports
 
----
-
-## Advanced Features
-
-The platform integrates AI-powered features that reduce manual overhead and capture revenue opportunities:
-
-- **AI Rider Routing** - Optimizes delivery routes for speed and order density
-- **AI ETA Prediction** - Accurately predicts preparation and delivery times
-- **AI Demand Forecasting** - Predicts order volume per zone for rider allocation
-- **AI Delivery Routing** - Optimizes multi-stop delivery sequences
-- **AI Menu Recommendations** - Personalized dish suggestions
-
----
-
-## Apps and Web Panels
-
-| Module | Description |
-|---|---|
-| Customer App (iOS + Android) | Browse, order, track, pay |
-| Rider App (iOS + Android) | Pickup, navigation, delivery, earnings |
-| Restaurant Dashboard (Web) | Orders, menu, analytics, settings |
-| Admin Web Panel | Restaurants, riders, fees, analytics |
-
----
-
-## Architecture
+## 🏗️ Architecture
 
 ```mermaid
 flowchart LR
-    A[Flutter Apps<br/>Android · iOS] --> G[REST API<br/>Laravel Backend]
-    W[Web Platform<br/>Responsive] --> G
-    P[Partner Panel] --> G
-    AD[Admin Dashboard] --> G
-    G --> DB[(MySQL)]
-    G --> S3[Object Storage]
+    A[Customer App<br/>Flutter]
+    B[Restaurant Dashboard]
+    W[Delivery Partner App]
+    AD[Admin Console]
+    A --> G[REST API<br/>Node.js]
+    B --> G
+    W --> G
+    AD --> G
+    G --> DB[(MongoDB)]
+    G --> MQ[WebSocket<br/>Order Stream]
+    MQ --> A
+    MQ --> W
+    G --> PAY[Stripe/Razorpay]
 ```
 
-**Stack:**
+**Stack:** Flutter mobile apps · Node.js or Laravel backend · MongoDB or PostgreSQL · real-time order stream via WebSocket · Stripe, Razorpay & regional gateways · Google Maps / Mapbox for routing
 
-| Layer | Technology |
-|---|---|
-| Mobile Apps | Flutter (iOS + Android, single codebase) |
-| Backend API | Node.js + Express |
-| Database | MongoDB |
-| Real-time | WebSockets (Socket.io) |
-| Maps and Navigation | Google Maps API / Mapbox |
-| Payments | Stripe, Razorpay, PayPal |
-| Notifications | Firebase Cloud Messaging (FCM) |
-| Cloud Hosting | AWS / DigitalOcean / Contabo VPS |
-| Admin Panel | React.js |
+## 📋 What’s Included
 
----
+- ✅ Full source code — backend, web, mobile apps, panels (no encryption, no license locks)
+- ✅ Deployment to your servers & app store submission assistance
+- ✅ Your branding — white-label rename, logo, colors, domain
+- ✅ 60 days post-launch support + 12 months of free updates
+- ✅ Documentation & handover
 
-## Revenue Streams
+**Pricing:** from **$3,399**, transparent on the [solution page](https://miracuves.com/deliveroo-clone/#pricing) — no "contact us for quote" games.
 
-The platform is engineered to generate revenue from day one through multiple complementary channels:
+## 🆚 Why Not Build From Scratch?
 
-- **Commission per order** - take 15-30% from each order
-- **Delivery fees** - customer-paid delivery charges
-- **Restaurant subscription** - monthly listing fee
-- **Promoted listings** - restaurants pay for top placement
-- Commission per order (15-25%)
-- Delivery fee
-- Restaurant subscription plans
-- Featured listings
-- Promoted restaurants
-- In-app advertising
+Custom food-delivery platforms run $80k–$400k and 6–12 months. A proven white-label base gets you to market in 6 working days for a fraction of that, with your budget preserved for restaurant onboarding and rider incentives.
 
----
+## 📚 Resources
 
-## Security and Compliance
+- 📖 [Deliveroo Clone — Full Solution Page](https://miracuves.com/deliveroo-clone) (features, pricing, demos, FAQ)
+- 💰 [How Much Does a Food Delivery App Cost in 2026?](https://miracuves.com/deliveroo-clone#pricing) pricing breakdown & what's included
+- 📝 [Best Deliveroo Clone Script in 2026](https://miracuves.com/deliveroo-clone/blog/) features, pricing & launch guide
+- 🧠 [Why Cloud Kitchens Need a Different POS](https://miracuves.com/deliveroo-clone/blog/) KDS, virtual brands, packaging rules
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/deliveroo-clone/facts/) every claim we make, verified
 
-- OTP-based authentication
-- SSL/TLS encrypted API communication
-- GDPR-ready data handling
+## 🏢 About Miracuves
+
+[Miracuves Solutions](https://miracuves.com) builds white-label clone apps and custom software from Mumbai, India — 90+ ready-made solutions, live demos for every product, transparent pricing, and delivery in 6 working days. Operating since 2010.
+
+**Talk to us:** [WhatsApp](https://wa.me/919830009649) · [Schedule a consultation](https://miracuves.com/schedule-consultation/) · [miracuves.com](https://miracuves.com)
 
 ---
 
-## What's Included
+### ⚠️ Note on This Repository
 
-| Plan | Price | What You Get |
-|---|---|---|
-| Standard | **$3,399** | Complete source code, all apps, admin panel, rebranding, 1 year updates |
-| Enterprise | Custom Quote | Everything in Standard + custom features, multi-region, priority support |
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/deliveroo-clone/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
-**What is included:**
-
-- Customer App (iOS + Android)
-- Rider App (iOS + Android)
-- Restaurant Dashboard (Web)
-- Admin Web Panel
-- Full Source Code
-- Complete Rebranding (your logo, colors, app name)
-- Server Deployment
-- App Store and Google Play Submission Support
-- 60 Days Free Bug Support
-- Free 1-Year Updates
+*Keywords: deliveroo clone, deliveroo clone script, food delivery app development, restaurant ordering, white label food delivery, cloud kitchen, Flutter food app, Node.js food platform*
 
 ---
-**Pricing:** from **$3,399** — transparent on the [solution page](https://miracuves.com/deliveroo-clone/#pricing).
-
-
-## Deployment Timeline
-
-| Day | Milestone |
-|---|---|
-| Day 1 | Server setup, environment configuration, initial deployment |
-| Day 2 | White-labeling - app name, logo, colors, splash screens |
-| Day 3 | Payment gateway integration + third-party API configuration |
-| Day 4 | Custom feature implementation (if applicable) |
-| Day 5 | QA, testing, bug fixes across all panels |
-| Day 6 | App Store + Google Play submission + Go-live |
-
-> **Average go-live: 6 business days from payment confirmation.**
-
----
-
-## Why Not Build From Scratch?
-
-| Factor | Build from Scratch | Miracuves Solution |
-|---|---|---|
-| Time to Launch | 6-12 months | 6 days |
-| Development Cost | $60,000-$150,000 | From $3,399 |
-| Source Code Ownership | Yes | Yes |
-| Customization | Full | Full |
-| Post-Launch Support | Depends on team | 60 days included |
-| Risk | High | Low |
-
----
-
-## Market Opportunity
-
-| Metric | Data |
-|---|---|
-| Global Online Food Delivery (2024) | $920 billion |
-| Projected Market Size (2030) | $1.4 trillion |
-| CAGR | ~7% |
-| Key Growth Markets | India, USA, UK, SEA, MENA |
-| Average Deliveries per Rider/Day | 15-25 |
-
-> Source: Statista, Grand View Research, Allied Market Research
-
----
-
-## Successful Verticals
-
-- Hyperlocal food delivery (like Deliveroo, UberEats)
-- Cloud kitchen and virtual restaurant delivery
-- Premium and fine dining delivery
-- Corporate lunch and catering delivery
-- Restaurant food delivery
-- Cloud kitchen delivery
-- Corporate lunch catering
-- Grocery delivery
-- Alcohol delivery
-
----
-
-## Client Testimonials
-
-> *"The cloud kitchen sync is a game-changer. We manage 50 kitchens from one dashboard and delivery times dropped 40%."*
-> - COO, Cloud Kitchen Network
-
-> *"Exceptional results from day one."*
-> - Verified Client
-
-> *"Scaled 3x faster than expected."*
-> - Startup Founder
-
----
-
-## FAQ
-
-**How much does a Deliveroo clone cost?**
-A white-label Deliveroo clone from Miracuves starts at $3,399 with complete source code ownership.
-
-**Does it support cloud kitchens?**
-Yes. Multi-kitchen sync with automated routing is included.
-
-**Is the rider app included?**
-Yes. A full rider app with navigation, earnings, and proof of delivery.
-
-**Do I get the source code?**
-Yes. Complete source code ownership is included.
-
-**How long does it take to launch?**
-6 business days from payment confirmation.
-
----
-
-## Related Solutions
-
-Explore our other white-label clone solutions:
-
-- [DoorDash Clone - Food Delivery](https://github.com/Miracuves-Solutions/DoorDash-Clone)
-- [UberEats Clone - Food Delivery](https://github.com/Miracuves-Solutions/UberEats-Clone)
-- [Delivery Hero Clone - Food Marketplace](https://github.com/Miracuves-Solutions/DeliveryHero-Clone)
-
----
-
-## Resources
-
-- [Full Solution Page](https://miracuves.com/deliveroo-clone/) — features, pricing, demos, FAQ
-
-
-## Get Started
-
-**Ready to launch your food delivery platform?**
-
-| Channel | Link |
-|---|---|
-| Full Solution Page | [miracuves.com/deliveroo-clone](https://miracuves.com/deliveroo-clone/) |
-| Email | info@miracuves.com |
-| WhatsApp | [+91 98300 09649](https://wa.me/919830009649) |
-| Book a Call | [Free Consultation](https://miracuves.com/contact/) |
-
----
-
-## About Miracuves
-
-**Miracuves Solutions Pvt. Ltd.** is a Mumbai-based software company specializing in white-label clone app solutions across 12+ industries.
-
-- 90+ ready-to-deploy solutions
-- 6-day delivery guarantee
-- 60+ engineers on staff
-- 3,900+ apps delivered
-- Full source code ownership
-- Clients across 40+ countries including India and USA
-
-[Explore all 90+ solutions at miracuves.com](https://miracuves.com)
-
----
-
-## Disclaimer
-
-This product is independently developed by Miracuves. All product names, logos, and brands are property of their respective owners. Use of these names does not imply endorsement.
-
----
-
-<div align="center">
-
-*(c) 2026 Miracuves Solutions Pvt. Ltd. | Mumbai, India*
-*This repository contains product documentation only - no proprietary source code is published here.*
-
-</div>
-
-
-*Keywords: deliveroo clone, deliveroo script, white label solution, laravel flutter app, clone script*
-
-
-
----
-
-### Note on This Repository
-
-This repository is a product overview. The full source code is delivered to clients on purchase. For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
-
 
 <!--
-=========================================================
-GENERATED FROM MIRACUVES NETFLIX-CLONE README TEMPLATE
-Canon: 6 working days, from $2,799 floor, 60 days support + 12 months updates.
-Never use 3 days. See https://miracuves.com/facts/ for audited claims.
-=========================================================
+══════════════════════════════════════════════════
+TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
+══════════════════════════════════════════════════
+{APP_NAME}        Deliveroo Clone
+{MX_NAME}         MXEats
+{CATEGORY}        Food Delivery & Restaurant Ordering Platform
+{DEMO_WEB}        mxeats.mimeld.com
+{PRICE}           $3,399
+{SLUG}            deliveroo-clone
+{SOLUTION_URL}    https://miracuves.com/deliveroo-clone/
+{VERTICAL}        food_delivery
+
+See /tmp/verticals/food_delivery.txt for the vertical config used to generate this README.
+══════════════════════════════════════════════════
 -->
